@@ -1,0 +1,40 @@
+Package: EUPAS107708
+Title: DARWIN EU® Age specific incidence rates of RSV related disease in Europe
+Version: 1.0.0.9000
+Authors@R: c(
+    person("DARWIN EU CC", email = "enquiries@darwin-eu.org", role = c("cre", "aut"))
+  )
+Description: This package contains the analytic code regarding the RSV study.
+License: Apache License (>= 2)
+Encoding: UTF-8
+LazyData: true
+Depends:
+    R (>= 4.1.0)
+Imports:
+    CDMConnector (>= 1.2.0),
+    DBI,
+    DrugUtilisation,
+    IncidencePrevalence (>= 0.5.3),
+    CodelistGenerator,
+    PatientProfiles (>= 0.5.1),
+    checkmate,
+    dplyr (>= 1.1.3),
+    glue,
+    zip,
+    log4r,
+    here,
+    kableExtra,
+    knitr,
+    lubridate,
+    readr,
+    shinydashboard,
+    stringr,
+    shiny,
+    magrittr,
+    utils,
+    CohortSurvival
+Suggests: 
+    testthat (>= 3.0.0),
+    rmarkdown
+Config/testthat/edition: 3
+Config/roxygen2/version: 8.0.0
